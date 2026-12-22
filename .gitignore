@@ -1,0 +1,11 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# Clé SSH privée (module 5)
+azure_tf
+
+# Mac
+.DS_Store
